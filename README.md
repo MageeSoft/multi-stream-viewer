@@ -19,7 +19,7 @@ A Blazor WebAssembly application for watching multiple live streams simultaneous
 ### Run Locally
 
 ```bash
-git clone https://github.com/pjmagee/multi-stream-viewer.git
+git clone https://github.com/MageeSoft/multi-stream-viewer.git
 cd multi-stream-viewer/MultiStreamViewer
 dotnet run
 ```
